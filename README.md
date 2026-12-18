@@ -1,4 +1,6 @@
-# exeercico-em-linguagem-c
+estrutura de codigo da linguagem c
+
+# exercicio-em-linguagem-c
 
 #include <stdio.h>
 
